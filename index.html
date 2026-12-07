@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">  <link rel="stylesheet" href="style.css">
+</head><body>
+<title>Maple Alim-E</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+
+<div class="app">
+  <header class="top"><span class="brand">Maple Alim-E</span><span class="crumb" id="crumb"></span></header>
+  <div class="shell">
+    <nav class="side" aria-label="메뉴">
+      <a href="#home" data-r="home">홈</a>
+      <a href="#hospital" data-r="hospital">원내공지</a>
+      <a href="#dept" data-r="dept">과별공지</a>
+      <a href="#refs" data-r="refs">참고자료</a>
+      <button class="wbtn" id="writeBtn" type="button" hidden>글쓰기</button>
+    </nav>
+    <main id="view"></main>
+  </div>
+  <div class="modal-wrap" id="modal" hidden><div class="modal" id="modalBox" role="dialog" aria-modal="true"></div></div>
+  <div class="toast" id="toast" hidden role="status"></div>
+</div>
+
+
+
+  <script src="script.js"></script>
+</body></html>
